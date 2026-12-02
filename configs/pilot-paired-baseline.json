@@ -1,0 +1,26 @@
+{
+  "kind": "train_validation_pilot",
+  "formal_run": false,
+  "policy": "baseline",
+  "seed": 0,
+  "device": "cpu",
+  "threads": 2,
+  "epochs": 2,
+  "max_steps": 64,
+  "batch_size": 32,
+  "train_samples": 1000,
+  "validation_samples": 200,
+  "learning_rate": 0.001,
+  "momentum": 0.9,
+  "paired_augmentation": {
+    "version": "paired-pilot-v1",
+    "padding": 4,
+    "flip_probability": 0.5,
+    "color_jitter": {
+      "brightness": 0.2,
+      "contrast": 0.2,
+      "saturation": 0.2,
+      "hue": 0.05
+    }
+  }
+}

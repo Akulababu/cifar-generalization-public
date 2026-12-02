@@ -1,0 +1,6 @@
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+Pillow==12.2.0
+tzdata==2026.5; sys_platform == "win32"
+-e .

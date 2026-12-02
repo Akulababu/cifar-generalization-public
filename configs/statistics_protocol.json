@@ -1,0 +1,16 @@
+{
+  "method_version": 1,
+  "status": "approved",
+  "approved_by": [
+    "A"
+  ],
+  "approved_at": "2026-11-21T14:43:24-08:00",
+  "repetitions": 1000,
+  "matched_per_class": 200,
+  "rng_seed": 20261020,
+  "confidence_level": 0.95,
+  "image_interval": "class-stratified paired percentile bootstrap, conditional on saved checkpoints",
+  "seed_variation": "five-seed mean and sample SD, reported separately from image intervals",
+  "matching": "old dataset, 200 per class without replacement per draw; shared draws across runs; new dataset fixed",
+  "limitations": "marginal descriptive intervals; no multiplicity correction; overlapping matching draws are not independent datasets"
+}

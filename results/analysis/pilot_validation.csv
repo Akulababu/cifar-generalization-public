@@ -1,0 +1,7 @@
+model,seed,learning_rate,selected_epoch,best_validation_accuracy,selected_for_formal
+resnet18,0,0.0125,15,0.914,false
+resnet18,0,0.025,15,0.9236,true
+resnet18,0,0.05,15,0.9232,false
+small_cnn,0,0.005,15,0.6606,false
+small_cnn,0,0.01,15,0.6642,false
+small_cnn,0,0.02,15,0.6908,true

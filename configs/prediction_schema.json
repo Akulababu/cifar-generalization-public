@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "单条 CIFAR 预测记录",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "sample_id",
+    "dataset",
+    "true_label",
+    "pred_label",
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "pattern": "^cf-(cnn|r18)-(base|jitter)-s[0-4]$"
+    },
+    "sample_id": {
+      "type": "string",
+      "pattern": "^(cifar10_test|cifar10_1_v6):[0-9]+$"
+    },
+    "dataset": {
+      "type": "string",
+      "enum": [
+        "cifar10_test",
+        "cifar10_1_v6"
+      ]
+    },
+    "true_label": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "pred_label": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "p0": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p1": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p2": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p3": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p4": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p5": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p6": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p7": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p8": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "p9": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "csv_columns": [
+    "run_id",
+    "sample_id",
+    "dataset",
+    "true_label",
+    "pred_label",
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9"
+  ],
+  "probability_sum_tolerance": 1e-05,
+  "argmax_tie_rule": "lowest_index",
+  "expected_rows": {
+    "cifar10_test": 10000,
+    "cifar10_1_v6": 2000
+  }
+}

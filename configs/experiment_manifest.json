@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "freeze_status": "approved",
+  "approved_by": [
+    "A"
+  ],
+  "frozen_at": "2026-11-21T14:43:24-08:00",
+  "frozen_commit": "2726f08a7c097ec7fe532f5a421f22e8f5920331",
+  "scope": {
+    "models": [
+      "small_cnn",
+      "resnet18"
+    ],
+    "policies": [
+      "baseline",
+      "color_jitter"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "formal_training_count": 20,
+    "main_baseline_count": 10,
+    "supplement_count": 10,
+    "eval_datasets": [
+      "cifar10_test",
+      "cifar10_1_v6"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "cf-cnn-base-s0",
+      "model": "small_cnn",
+      "policy": "baseline",
+      "seed": 0,
+      "paired_run_id": "cf-cnn-jitter-s0",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-base-s0.json"
+    },
+    {
+      "run_id": "cf-cnn-jitter-s0",
+      "model": "small_cnn",
+      "policy": "color_jitter",
+      "seed": 0,
+      "paired_run_id": "cf-cnn-base-s0",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-jitter-s0.json"
+    },
+    {
+      "run_id": "cf-cnn-base-s1",
+      "model": "small_cnn",
+      "policy": "baseline",
+      "seed": 1,
+      "paired_run_id": "cf-cnn-jitter-s1",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-base-s1.json"
+    },
+    {
+      "run_id": "cf-cnn-jitter-s1",
+      "model": "small_cnn",
+      "policy": "color_jitter",
+      "seed": 1,
+      "paired_run_id": "cf-cnn-base-s1",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-jitter-s1.json"
+    },
+    {
+      "run_id": "cf-cnn-base-s2",
+      "model": "small_cnn",
+      "policy": "baseline",
+      "seed": 2,
+      "paired_run_id": "cf-cnn-jitter-s2",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-base-s2.json"
+    },
+    {
+      "run_id": "cf-cnn-jitter-s2",
+      "model": "small_cnn",
+      "policy": "color_jitter",
+      "seed": 2,
+      "paired_run_id": "cf-cnn-base-s2",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-jitter-s2.json"
+    },
+    {
+      "run_id": "cf-cnn-base-s3",
+      "model": "small_cnn",
+      "policy": "baseline",
+      "seed": 3,
+      "paired_run_id": "cf-cnn-jitter-s3",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-base-s3.json"
+    },
+    {
+      "run_id": "cf-cnn-jitter-s3",
+      "model": "small_cnn",
+      "policy": "color_jitter",
+      "seed": 3,
+      "paired_run_id": "cf-cnn-base-s3",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-jitter-s3.json"
+    },
+    {
+      "run_id": "cf-cnn-base-s4",
+      "model": "small_cnn",
+      "policy": "baseline",
+      "seed": 4,
+      "paired_run_id": "cf-cnn-jitter-s4",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-base-s4.json"
+    },
+    {
+      "run_id": "cf-cnn-jitter-s4",
+      "model": "small_cnn",
+      "policy": "color_jitter",
+      "seed": 4,
+      "paired_run_id": "cf-cnn-base-s4",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-cnn-jitter-s4.json"
+    },
+    {
+      "run_id": "cf-r18-base-s0",
+      "model": "resnet18",
+      "policy": "baseline",
+      "seed": 0,
+      "paired_run_id": "cf-r18-jitter-s0",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-base-s0.json"
+    },
+    {
+      "run_id": "cf-r18-jitter-s0",
+      "model": "resnet18",
+      "policy": "color_jitter",
+      "seed": 0,
+      "paired_run_id": "cf-r18-base-s0",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-jitter-s0.json"
+    },
+    {
+      "run_id": "cf-r18-base-s1",
+      "model": "resnet18",
+      "policy": "baseline",
+      "seed": 1,
+      "paired_run_id": "cf-r18-jitter-s1",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-base-s1.json"
+    },
+    {
+      "run_id": "cf-r18-jitter-s1",
+      "model": "resnet18",
+      "policy": "color_jitter",
+      "seed": 1,
+      "paired_run_id": "cf-r18-base-s1",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-jitter-s1.json"
+    },
+    {
+      "run_id": "cf-r18-base-s2",
+      "model": "resnet18",
+      "policy": "baseline",
+      "seed": 2,
+      "paired_run_id": "cf-r18-jitter-s2",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-base-s2.json"
+    },
+    {
+      "run_id": "cf-r18-jitter-s2",
+      "model": "resnet18",
+      "policy": "color_jitter",
+      "seed": 2,
+      "paired_run_id": "cf-r18-base-s2",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-jitter-s2.json"
+    },
+    {
+      "run_id": "cf-r18-base-s3",
+      "model": "resnet18",
+      "policy": "baseline",
+      "seed": 3,
+      "paired_run_id": "cf-r18-jitter-s3",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-base-s3.json"
+    },
+    {
+      "run_id": "cf-r18-jitter-s3",
+      "model": "resnet18",
+      "policy": "color_jitter",
+      "seed": 3,
+      "paired_run_id": "cf-r18-base-s3",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-jitter-s3.json"
+    },
+    {
+      "run_id": "cf-r18-base-s4",
+      "model": "resnet18",
+      "policy": "baseline",
+      "seed": 4,
+      "paired_run_id": "cf-r18-jitter-s4",
+      "owner_module": "B",
+      "reviewer_module": "C",
+      "purpose": "main_gap",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-base-s4.json"
+    },
+    {
+      "run_id": "cf-r18-jitter-s4",
+      "model": "resnet18",
+      "policy": "color_jitter",
+      "seed": 4,
+      "paired_run_id": "cf-r18-base-s4",
+      "owner_module": "C",
+      "reviewer_module": "B",
+      "purpose": "supplement_color",
+      "status": "planned",
+      "config_ref": "configs/formal/cf-r18-jitter-s4.json"
+    }
+  ]
+}

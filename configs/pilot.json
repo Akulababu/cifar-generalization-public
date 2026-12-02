@@ -1,0 +1,16 @@
+{
+  "kind": "train_validation_pilot",
+  "formal_run": false,
+  "policy": "baseline",
+  "paired_augmentation_status": "not_implemented",
+  "seed": 0,
+  "device": "cpu",
+  "threads": 2,
+  "epochs": 2,
+  "max_steps": 64,
+  "batch_size": 32,
+  "train_samples": 1000,
+  "validation_samples": 200,
+  "learning_rate": 0.001,
+  "momentum": 0.9
+}

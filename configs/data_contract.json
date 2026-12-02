@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "freeze_status": "approved",
+  "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image_shape": [
+    32,
+    32,
+    3
+  ],
+  "cifar10_train": {
+    "source_url": "https://cave.cs.toronto.edu/kriz/cifar.html",
+    "sample_count": 50000,
+    "files_sha256": {
+      "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+      "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+      "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+      "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+      "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+    },
+    "raw_layout": "50000x3072 uint8; R plane, then G, then B; loader reshapes to NCHW",
+    "dtype": "uint8"
+  },
+  "cifar10_test": {
+    "source_url": "https://cave.cs.toronto.edu/kriz/cifar.html",
+    "sample_count": 10000,
+    "per_class": 1000,
+    "id_prefix": "cifar10_test",
+    "files_sha256": {
+      "test_batch": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831"
+    },
+    "raw_layout": "10000x3072 uint8; R plane, then G, then B; loader reshapes to NCHW",
+    "dtype": "uint8"
+  },
+  "cifar10_1_v6": {
+    "source_url": "https://github.com/modestyachts/CIFAR-10.1",
+    "sample_count": 2000,
+    "per_class": 200,
+    "id_prefix": "cifar10_1_v6",
+    "required_files": [
+      "cifar10.1_v6_data.npy",
+      "cifar10.1_v6_labels.npy"
+    ],
+    "files_sha256": {
+      "cifar10.1_v6_data.npy": "2997188e5816f5bd545dc77771b6227828c28146049fcecf3fa10775474cacc6",
+      "cifar10.1_v6_labels.npy": "ae40beda001693674edc94d925ee8268cfe68905f8f9aff800c8dcdfcd6c9448"
+    },
+    "raw_layout": "NHWC (2000,32,32,3)",
+    "dtype": "uint8"
+  },
+  "split": {
+    "source": "cifar10_train",
+    "stratified": true,
+    "train_count": 45000,
+    "validation_count": 5000,
+    "seed": 0,
+    "indices_ref": "data/processed/train_validation_split.json",
+    "indices_sha256": "b49af3fb3da22434d727a06a78546ca9d465e38e729c3e02f488c12332edc3df"
+  },
+  "preprocessing": {
+    "normalization": "fixed mean=std=0.5 per channel; statistics_ref is audit only, not read by training",
+    "train_only_statistics": true,
+    "test_deterministic": true,
+    "statistics_ref": "results/data_audit/20261023_train/train_audit.json",
+    "statistics_sha256": "698036d6980d23c1c547964cbcc4a42bf4b0b26b7a33ae2896e887864162852f"
+  },
+  "verified_by": ["D"]
+}

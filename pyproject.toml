@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csci567-cifar-project"
+version = "0.1.0"
+description = "Train/validation-only CIFAR project starter"
+requires-python = ">=3.10"
+dependencies = ["torch==2.11.0", "torchvision==0.26.0", "numpy==2.2.6", "Pillow==12.2.0", "tzdata==2026.5; sys_platform == 'win32'"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cifar_project"]
+namespaces = false

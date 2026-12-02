@@ -1,0 +1,17 @@
+run_id,sample_id,dataset,true_label,pred_label,p0,p1,p2,p3,p4,p5,p6,p7,p8,p9
+cf-cnn-base-s0,cifar10_test:0,cifar10_test,0,0,1,0,0,0,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_test:1,cifar10_test,1,1,0,1,0,0,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_test:2,cifar10_test,2,2,0,0,1,0,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_test:3,cifar10_test,3,4,0,0,0,0,1,0,0,0,0,0
+cf-cnn-base-s0,cifar10_1_v6:0,cifar10_1_v6,0,0,1,0,0,0,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_1_v6:1,cifar10_1_v6,1,1,0,1,0,0,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_1_v6:2,cifar10_1_v6,2,3,0,0,0,1,0,0,0,0,0,0
+cf-cnn-base-s0,cifar10_1_v6:3,cifar10_1_v6,3,4,0,0,0,0,1,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_test:0,cifar10_test,0,0,1,0,0,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_test:1,cifar10_test,1,1,0,1,0,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_test:2,cifar10_test,2,2,0,0,1,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_test:3,cifar10_test,3,3,0,0,0,1,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_1_v6:0,cifar10_1_v6,0,0,1,0,0,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_1_v6:1,cifar10_1_v6,1,1,0,1,0,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_1_v6:2,cifar10_1_v6,2,2,0,0,1,0,0,0,0,0,0,0
+cf-cnn-jitter-s0,cifar10_1_v6:3,cifar10_1_v6,3,4,0,0,0,0,1,0,0,0,0,0

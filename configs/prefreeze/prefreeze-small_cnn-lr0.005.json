@@ -1,0 +1,52 @@
+{
+  "kind": "prefreeze_validation_pilot",
+  "pilot_id": "prefreeze-small_cnn-lr0.005",
+  "train_config": {
+    "kind": "formal_train_validation",
+    "formal_run": true,
+    "model": "small_cnn",
+    "policy": "baseline",
+    "seed": 0,
+    "epochs": 15,
+    "max_steps": 21105,
+    "batch_size": 32,
+    "threads": 2,
+    "device": "cuda",
+    "optimizer": {
+      "name": "SGD",
+      "learning_rate": 0.005,
+      "momentum": 0.9,
+      "weight_decay": 0.0005
+    },
+    "scheduler": {
+      "name": "linear_to_zero"
+    },
+    "checkpoint_rule": "best_validation_accuracy_earliest",
+    "precision": "float32",
+    "amp": false,
+    "tf32": false,
+    "normalization": {
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "paired_augmentation": {
+      "version": "paired-pilot-v1",
+      "padding": 4,
+      "flip_probability": 0.5,
+      "color_jitter": {
+        "brightness": 0.2,
+        "contrast": 0.2,
+        "saturation": 0.2,
+        "hue": 0.05
+      }
+    }
+  }
+}
