@@ -1,5 +1,7 @@
 # CIFAR-10 test-set generalization
 
+[**Read the final project report (PDF)**](report.pdf)
+
 This is the public code and results companion to a CSCI 567 study of CIFAR-10 and CIFAR-10.1 v6. Twenty runs cover two models, two training policies, and five seeds. The grading snapshot maps to the team's frozen results revision `0cff35003176c57b638fa06dde8391f9e3e1543d`. The experiment manifest records the earlier protocol freeze.
 
 [Methods and dated protocol](docs/methods.md) · [Reported tables](results/analysis/report/tables.md) · [Run-level results](results/analysis/report/runs.csv) · [Training configurations](configs/formal/) · [30-model reference counts](results/analysis/author_model_counts.csv)
